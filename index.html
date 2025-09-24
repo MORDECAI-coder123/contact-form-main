@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  
+  <title>Frontend Mentor | Contact form</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+   h1{
+    color: grey;
+    font-size: 70px;
+
+}
+p{
+  color:rgb(59, 58, 58);
+}
+label{
+  color: rgb(63, 62, 62);
+  font-size: 20px;
+  margin-top: 45px;
+  padding-bottom: 30px;
+}
+input{
+
+    margin-top: 30px;
+}
+.wonder{
+  width: 400px;
+  height: 70px;
+    margin-top: 30px;
+}
+.hi{
+  
+    margin-top: 30px;
+    margin-left: 30px;
+}
+.joy{
+  font-size: 20px;
+  margin-top: 30px;
+
+}
+.checkbox{
+width: 30px;
+}
+.btn{
+  width: 600px;
+  margin-top: 25px;
+  height: 60px;
+  background-color: rgb(0, 128, 107);
+  color: #fff;
+  font-size: 20px;
+  border: none;
+}
+.btn:hover{
+  background: green;
+}
+@media screen and (max-width: 375px) {
+label, input, .handsome, h1{
+  width: 100%;
+  margin-top: 0;
+}
+}
+body{
+  height: auto;
+}
+.handsome{
+  height: 40px;
+  width: 400px;
+}
+.bay{
+  height: 500px;
+  text-align: center;
+  margin-top: 500px;
+}
+.bye{
+  color: black;
+  font-size: 30px;
+}
+a{
+   color: white;
+  font-size: 30px;
+  text-decoration: none;
+}
+.let{
+  width: 300px;
+  height: 40px;
+  margin-left: 30px;
+}
+.faith{
+  margin-left: 20px;
+}
+.key{
+  width: 450px;
+  height: 100px;
+}
+.first{
+width: 50%;
+  height: 70%;
+  background-color: #fff;
+margin-left: 500px;
+}
+.flex-container{
+  
+display: flex;
+flex-wrap: wrap;
+flex-direction: row;
+margin-right: 300px;
+margin-top: 0px;
+flex-grow: 2;
+text-align: center;
+}
+.flex-box1{
+position: relative;
+right: 200px;
+
+}
+.flex-box2{
+flex-direction: row;
+}
+.free{
+margin-top: 60px;
+}
+body{
+ background: rgb(143, 190, 190);
+ height: 40%;
+}
+table{
+ text-align: left;
+}
+.hat{
+  text-align: center;
+}
+/* ...existing code... */
+@media screen and (max-width: 800px) {
+  .first, .let, .wonder, .key, .btn {
+    width: 95% !important;
+    min-width: unset;
+    margin-left: 0 !important;
+  }
+  .flex-container, .flex-box1, .flex-box2, .flex-box3, .flex-box4, .flex-box5, .flex-box6, .flex-box7 {
+    flex-direction: column !important;
+    align-items: stretch !important;
+    margin-right: 0 !important;
+  }
+  h1 {
+    font-size: 2em;
+  }
+  body {
+    padding: 10px;
+  }
+}
+  </style>
+
+</head>
+<link rel="stylesheet" href="style.css">
+<body style="max-width: 100%; height:auto;">
+  <form id="contactForm">
+   <div class="first">
+ <h1>  Contact Us</h1><br>
+  <div class="flex-container">
+ 
+    <table>
+       <div class="flex-box1">
+
+
+
+
+<td><label> First Name *</label><br>
+   <input class="let" id="firstName" type="text"  required>
+
+<span class="error" id="firstNameError"></span></td></div>
+
+<td><div class="flex-box2">
+  <label> Last Name *</label><br>
+    <input class="let" id="lastName" type="text"  required>
+    <span class="error" id="lastNameError"></span>
+ <br></td>
+
+</div>
+    </table>
+   
+
+ 
+
+
+
+    </div>
+   
+     <div class="flex-box3">
+    <div class="glory" style="margin-top: 30px;">
+<label class="free">Email Address *</label><br>
+
+  <input class="wonder" type="text-box" placeholder="" value=""><br> 
+
+   
+</div>
+<div class="glory" style="margin-top: 30px; ">
+<label style="margin-top: 20px;">Query Type *</label>
+<table>
+  <div class="flex-box4">
+ <td> <div style="border: 1px solid #ccc; padding: 10px; width: 300px; height: 40px;">
+  <label class="joy">
+      <input class="hi" type="checkbox" name="agree" />
+    General Enquiry    </label></td>
+  
+    
+</div>
+<td><div class="flex-box5">    <div class="handsome" style="border: 1px solid #ccc; padding: 10px; width: 300px;  margin-left: 20px; height: 40px;">
+<label class="joy">
+      <input type="checkbox" name="agree" />
+    Support Request   </label></div>
+</div> </div></td>
+</table>
+
+<div class="flex-box6">
+ 
+<label>Message *</label><br>
+ <input class="key" type="text-box" placeholder="" value=" "><br>
+</div>
+<div class="flex-box7">
+  <div class="hey">
+<input type="checkbox" name="agree" /><label class="faith">I consent to being contacted by the team *</label>
+</div>
+</div>
+
+
+
+
+ </div>
+ <div class="hat"><button class="btn">Submit</button></div>
+ <br>
+
+  </div> 
+    </div>
+
+  </form>
+
+
+<script src="index.js" defer>
+
+</script>
+
+
+  
+  
+  <div class="bay">
+    <p class="bye">Challenge by</p> <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
+   <p class="bye">Coded by</p>  <a href="#">Your Name Here</a>.
+  </div>
+  </div>
+    
+</body>
+</html>
