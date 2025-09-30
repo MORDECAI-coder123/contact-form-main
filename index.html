@@ -11,10 +11,13 @@
   <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
   <style>
    h1{
-    color: grey;
-    font-size: 70px;
+    color: black;
+    margin-top: 60px;
+    font-size: 45px;
+    margin-left: 40px;
 
 }
+
 p{
   color:rgb(59, 58, 58);
 }
@@ -25,12 +28,11 @@ label{
   padding-bottom: 30px;
 }
 input{
-
+border-radius: 5px;
     margin-top: 30px;
 }
 .wonder{
-  width: 400px;
-  height: 70px;
+ border-radius: 7px;
     margin-top: 30px;
 }
 .hi{
@@ -58,23 +60,21 @@ width: 30px;
 .btn:hover{
   background: green;
 }
-@media screen and (max-width: 375px) {
-label, input, .handsome, h1{
-  width: 100%;
-  margin-top: 0;
-}
-}
-body{
-  height: auto;
-}
+
+
+
 .handsome{
   height: 40px;
   width: 400px;
 }
-.bay{
+.flex-box8{
   height: 500px;
   text-align: center;
-  margin-top: 500px;
+  margin-top: 200px;
+  position: relative
+  ;
+
+
 }
 .bye{
   color: black;
@@ -85,6 +85,7 @@ a{
   font-size: 30px;
   text-decoration: none;
 }
+
 .let{
   width: 300px;
   height: 40px;
@@ -93,18 +94,26 @@ a{
 .faith{
   margin-left: 20px;
 }
+
+form{  margin-top: 40px;
+
+}
+.
 .key{
   width: 450px;
   height: 100px;
 }
+
 .first{
-width: 50%;
-  height: 70%;
+width: 60%;
+  height: 90%;
   background-color: #fff;
-margin-left: 500px;
+
+
+margin-top: 40px;
 }
 .flex-container{
-  
+
 display: flex;
 flex-wrap: wrap;
 flex-direction: row;
@@ -115,18 +124,33 @@ text-align: center;
 }
 .flex-box1{
 position: relative;
-right: 200px;
 
+
+}
+.flex-box4{
+  border-radius: 5px;
+}
+.handsome{
+  border-radius: 5px;
 }
 .flex-box2{
 flex-direction: row;
+margin-left: 40px;
 }
+.new{
+  border-radius: 5px;
+}
+.flex-box6{
+  margin-top: 20px;
+}
+
 .free{
 margin-top: 60px;
 }
 body{
  background: rgb(143, 190, 190);
  height: 40%;
+ 
 }
 table{
  text-align: left;
@@ -135,34 +159,115 @@ table{
   text-align: center;
 }
 /* ...existing code... */
-@media screen and (max-width: 800px) {
-  .first, .let, .wonder, .key, .btn {
-    width: 95% !important;
-    min-width: unset;
-    margin-left: 0 !important;
+@media only screen and (max-width: 600px) {
+ 
+  .wrapper main{
+    width: 100%;
+    
   }
-  .flex-container, .flex-box1, .flex-box2, .flex-box3, .flex-box4, .flex-box5, .flex-box6, .flex-box7 {
-    flex-direction: column !important;
-    align-items: stretch !important;
-    margin-right: 0 !important;
+  button{
+    width: 100px;
+    
+  }
+  .form{
+    width: 500px;
+    height: 90%;
   }
   h1 {
-    font-size: 2em;
+    font-size: 10vw;
   }
+
+
+
+  .flex-container{
+  display: flex;
+  flex-direction: column;
+ 
+}
+.dave{
+
+}
+.flex-box2{
+  margin-top: 240px;
+  right: 380px;
+  position: relative;
+
+}
+.flex-box6{
+  margin-top: 150px;
+}
+.buy{
+  position: relative;
+  top: 70px;
+  right: 342px;
+  margin-top: 20px;
+}
+}
+@media only screen and (min-width: 300px) and (max-width: 1280px) {
+   .wrapper main{
+    width: 100%;
+    
+  }
+form{
+    width:  100%;
+   
+  
+   
+  }
+  .btn{
+    width: 200px;
+  }
+  h1 {
+    font-size: 45px;
+    position: relative;
+    right: 230px;
+  }
+ 
   body {
     padding: 10px;
+    height: 50%;
   }
+  .flex-container{
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+ 
 }
+.flex-box2{
+  margin-top: 240px;
+  right: 350px;
+  margin-left: 25px;
+  position: relative;
+
+}
+.first{
+  width: 100%;
+  height:90%;
+}
+.flex-box6{
+  margin-top: 150px;
+}
+.buy{
+  position: relative;
+  top: 70px;
+  right: 342px;
+  margin-top: 40px;
+}
+}
+  
+  
   </style>
 
 </head>
 <link rel="stylesheet" href="style.css">
-<body style="max-width: 100%; height:auto;">
-  <form id="contactForm">
+<body>
+  <div class="wrapper main">
+       <div class="open">
+<form id="contactForm">
    <div class="first">
- <h1>  Contact Us</h1><br>
-  <div class="flex-container">
  
+  <div class="flex-container">
+ <h1>  Contact Us</h1><br>
     <table>
        <div class="flex-box1">
 
@@ -193,8 +298,9 @@ table{
      <div class="flex-box3">
     <div class="glory" style="margin-top: 30px;">
 <label class="free">Email Address *</label><br>
+<textarea  class="wonder" rows="5" cols="50"></textarea>
 
-  <input class="wonder" type="text-box" placeholder="" value=""><br> 
+
 
    
 </div>
@@ -202,14 +308,14 @@ table{
 <label style="margin-top: 20px;">Query Type *</label>
 <table>
   <div class="flex-box4">
- <td> <div style="border: 1px solid #ccc; padding: 10px; width: 300px; height: 40px;">
+ <td class="dave"> <div class="new" style="border: 1px solid #ccc; padding: 10px; width: 300px; height: 40px; margin-top: 20px;">
   <label class="joy">
       <input class="hi" type="checkbox" name="agree" />
     General Enquiry    </label></td>
   
     
 </div>
-<td><div class="flex-box5">    <div class="handsome" style="border: 1px solid #ccc; padding: 10px; width: 300px;  margin-left: 20px; height: 40px;">
+<td class="buy"><div class="flex-box5">    <div class="handsome" style="border: 1px solid #ccc; padding: 10px; width: 300px; margin-left: 20px;  margin-top: 20px; height: 40px;">
 <label class="joy">
       <input type="checkbox" name="agree" />
     Support Request   </label></div>
@@ -219,7 +325,7 @@ table{
 <div class="flex-box6">
  
 <label>Message *</label><br>
- <input class="key" type="text-box" placeholder="" value=" "><br>
+<textarea  class="wonder" rows="8" cols="50"></textarea><br>
 </div>
 <div class="flex-box7">
   <div class="hey">
@@ -236,6 +342,13 @@ table{
 
   </div> 
     </div>
+ 
+    </div>
+ 
+     <div class="flex-box8">
+    <p class="bye">Challenge by</p> <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
+   <p class="bye">Coded by</p>  <a href="#">Your Name Here</a>.
+  </div>
 
   </form>
 
@@ -247,11 +360,10 @@ table{
 
   
   
-  <div class="bay">
-    <p class="bye">Challenge by</p> <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
-   <p class="bye">Coded by</p>  <a href="#">Your Name Here</a>.
+ 
   </div>
   </div>
+ 
     
 </body>
 </html>
